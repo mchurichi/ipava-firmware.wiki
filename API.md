@@ -1,10 +1,12 @@
 ### GET /api/status
-#### Example
-`curl http://{iPava}/api/status`
 
 #### Description
 Get device current status
 
+#### Usage
+```bash
+curl -X GET "http://{iPava}/api/status"
+```
 #### Sample response
 ```json
 {
@@ -17,5 +19,23 @@ Get device current status
 }
 ```
 
-### GET /api/start
-gwetfgwetfw
+### POST /api/start
+
+#### Description
+Starts the device with the desired temperature
+
+#### Usage
+```
+curl -X POST "http://{iPava}/api/start/" -d '{"temperature":83}'
+```
+#### Sample response
+```json
+{
+  "auth": true,
+  "success": true,
+  "response": {
+    "taskId": 1,
+    "ack": true
+  }
+}
+```
