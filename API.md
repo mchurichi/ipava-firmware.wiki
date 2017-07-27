@@ -10,6 +10,7 @@ curl -X GET "http://{iPava}/api/status"
 #### Sample response
 ```json
 {
+  "deviceId": "iPava_1235",
   "auth": true,
   "success": true,
   "response": {
