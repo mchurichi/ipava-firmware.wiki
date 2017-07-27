@@ -1,7 +1,7 @@
 ### GET /api/status
 
 #### Description
-Get device current status
+Get the current status of the device
 
 #### Usage
 ```bash
